@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Miss Tulips Green Dry Cleaner — concept site</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Bebas+Neue&family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600;700&family=Jost:wght@300;400;500;600&family=Oswald:wght@300;400;500;600;700&family=Pacifico&family=Poppins:wght@300;400;500;600;700&family=Roboto+Mono:wght@400;500;700&family=Space+Grotesk:wght@400;500;600;700&family=Zilla+Slab:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{background:#0d0d0f;color:#e9e9ec;font-family:'Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+body.viewing{overflow-x:hidden}
+a{color:inherit}
+img{display:block;max-width:100%}
+/* --- standalone overrides --- */
+body{overflow-x:hidden;background:#f6f8f3}
+.view{display:block;min-height:100vh}
+.concept-foot{padding:30px 6vw;font-size:11.5px;line-height:1.7;text-align:center}
+/* --- scoped design --- */
+#v-tulips{background:#f6f8f3;color:#2c3a30;font-family:'Poppins',sans-serif}
+#v-tulips .nav{display:flex;align-items:center;justify-content:space-between;padding:22px 6vw;position:relative;z-index:2}
+#v-tulips .brand{font-family:'Fraunces';font-size:23px;font-weight:600;color:#3a5a43;display:flex;align-items:center;gap:9px}
+#v-tulips .brand .lf{width:26px;height:26px;background:#6b9a74;border-radius:50% 50% 50% 0;transform:rotate(45deg);display:inline-block}
+#v-tulips .nav .lk{display:flex;gap:26px;font-size:13.5px;color:#5e7264;font-weight:500}
+#v-tulips .nav .bk{background:#3a5a43;color:#fff;padding:10px 20px;border-radius:24px;font-size:13.5px;font-weight:500}
+#v-tulips .hero{display:grid;grid-template-columns:1fr 1fr;gap:20px;align-items:center;padding:30px 6vw 60px;max-width:1240px;margin:0 auto}
+#v-tulips .hero .tx .p{display:inline-block;background:#e3efe0;color:#3a5a43;font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;padding:7px 14px;border-radius:20px}
+#v-tulips .hero h1{font-family:'Fraunces';font-weight:600;font-size:clamp(38px,5.6vw,66px);line-height:1.02;margin:20px 0 0;color:#28382d;letter-spacing:-.01em}
+#v-tulips .hero h1 em{font-style:italic;color:#6b9a74}
+#v-tulips .hero p{font-size:16.5px;line-height:1.7;color:#516057;margin-top:20px;max-width:44ch}
+#v-tulips .hero .cta{display:flex;gap:13px;flex-wrap:wrap;margin-top:28px}
+#v-tulips .btn{border:none;cursor:pointer;font-family:'Poppins';font-weight:600;font-size:15px;padding:14px 26px;border-radius:28px;text-decoration:none;display:inline-block}
+#v-tulips .btn.p{background:#3a5a43;color:#fff}
+#v-tulips .btn.s{background:#fff;color:#3a5a43;border:1.5px solid #cfe0cc}
+#v-tulips .hero img{border-radius:22px;box-shadow:0 30px 60px -30px rgba(58,90,67,.5)}
+#v-tulips .eco{background:#3a5a43;color:#eaf2e6;padding:56px 6vw}
+#v-tulips .eco .in{max-width:1120px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:30px}
+#v-tulips .eco .it .ic{font-size:26px;margin-bottom:12px}
+#v-tulips .eco .it h3{font-family:'Fraunces';font-size:20px;font-weight:600;margin-bottom:8px;color:#fff}
+#v-tulips .eco .it p{font-size:14px;line-height:1.65;color:#c4d6bf}
+#v-tulips .sect{max-width:1120px;margin:0 auto;padding:64px 6vw}
+#v-tulips .sect h2{font-family:'Fraunces';font-weight:600;font-size:clamp(28px,4vw,44px);color:#28382d;text-align:center}
+#v-tulips .sect .sub{text-align:center;color:#6b7d70;margin:10px auto 40px;max-width:52ch;line-height:1.6}
+#v-tulips .svc{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:18px}
+#v-tulips .svc .c{background:#fff;border:1px solid #e4ede0;border-radius:16px;padding:26px;transition:.18s}
+#v-tulips .svc .c:hover{box-shadow:0 16px 34px -22px rgba(58,90,67,.5);transform:translateY(-3px)}
+#v-tulips .svc .c.star{background:#eef5ea;border-color:#cfe0cc}
+#v-tulips .svc .c .tag{font-size:11px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:#6b9a74}
+#v-tulips .svc .c h3{font-family:'Fraunces';font-size:22px;font-weight:600;margin:8px 0 8px;color:#2c3a30}
+#v-tulips .svc .c p{font-size:13.5px;line-height:1.6;color:#5e7264}
+/* booking */
+#v-tulips .book{background:#eef5ea;border-radius:24px;max-width:940px;margin:0 auto;padding:44px;display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
+#v-tulips .book h2{text-align:left;font-size:clamp(26px,3.4vw,38px)}
+#v-tulips .book p{color:#516057;line-height:1.65;margin:12px 0 0;font-size:15px}
+#v-tulips .book .steps{margin-top:20px;list-style:none}
+#v-tulips .book .steps li{display:flex;gap:12px;align-items:flex-start;margin-bottom:12px;font-size:14px;color:#3a5a43}
+#v-tulips .book .steps li b{background:#6b9a74;color:#fff;width:24px;height:24px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:13px;flex-shrink:0}
+#v-tulips .bform{background:#fff;border-radius:18px;padding:26px;box-shadow:0 20px 44px -28px rgba(58,90,67,.5)}
+#v-tulips .bform label{display:block;font-size:12px;font-weight:600;color:#3a5a43;margin:0 0 6px}
+#v-tulips .bform .f{margin-bottom:15px}
+#v-tulips .bform input,#v-tulips .bform select{width:100%;border:1.5px solid #dbe7d6;border-radius:10px;padding:11px 13px;font-family:'Poppins';font-size:14px;color:#2c3a30;background:#fbfdfa}
+#v-tulips .bform .two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+#v-tulips .bform button{width:100%;background:#3a5a43;color:#fff;border:none;padding:14px;border-radius:26px;font-family:'Poppins';font-weight:600;font-size:15px;cursor:pointer;margin-top:4px}
+#v-tulips .bform button:hover{background:#2f4a37}
+#v-tulips .bok{display:none;text-align:center;padding:20px 0}
+#v-tulips .bok.on{display:block}
+#v-tulips .bok .ck{width:60px;height:60px;border-radius:50%;background:#e3efe0;color:#3a5a43;font-size:32px;display:flex;align-items:center;justify-content:center;margin:0 auto 14px}
+#v-tulips .bok h3{font-family:'Fraunces';font-size:24px;color:#2c3a30}
+#v-tulips .bok p{color:#5e7264;margin-top:8px;font-size:14px}
+#v-tulips .rev{background:#fff;padding:60px 6vw;border-top:1px solid #e8efe4}
+#v-tulips .rev .rg{max-width:1060px;margin:26px auto 0;display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:20px}
+#v-tulips .rev blockquote{background:#f6f8f3;border-radius:16px;padding:26px;font-size:15px;line-height:1.65;color:#3d4d42}
+#v-tulips .rev .stars{color:#6b9a74;margin-bottom:9px;letter-spacing:2px}
+#v-tulips .rev cite{display:block;margin-top:13px;font-style:normal;font-weight:600;color:#6b9a74;font-size:13px}
+#v-tulips .concept-foot{background:#eef2ea;color:#7d8c80}
+
+/* =================================================================
+   VIEW 4 — ENTERPRISE FLOWER STUDIO  (editorial florist lookbook)
+   ================================================================= */
+/* --- responsive --- */
+@media(max-width:820px){
+#v-tulips .hero,#v-tulips .book{grid-template-columns:1fr}
+#v-tulips .nav .lk{display:none}
+}
+</style>
+</head>
+<body>
+<section class="view" id="v-tulips" data-name="Miss Tulips Green Dry Cleaner" data-visit="https://misstulipsgreendrycleaner.com/">
+    <div class="nav">
+      <div class="brand"><span class="lf"></span> Miss Tulips</div>
+      <div class="lk"><span>Services</span><span>Our green process</span><span>Reviews</span></div>
+      <a class="bk" href="#mt-book" onclick="event.preventDefault();document.getElementById('mt-book').scrollIntoView({behavior:'smooth'})">Schedule a pickup</a>
+    </div>
+    <div class="hero">
+      <div class="tx">
+        <span class="p">Kelowna's only truly green dry cleaner</span>
+        <h1>Beautifully clean.<br><em>Gently</em> done.</h1>
+        <p>A family-run studio using a state-of-the-art green cleaning machine and hand-pressing every garment — no harsh chemicals, no environmental fee. From wedding gowns to weekly suits.</p>
+        <div class="cta">
+          <a class="btn p" href="#mt-book" onclick="event.preventDefault();document.getElementById('mt-book').scrollIntoView({behavior:'smooth'})">Schedule a free pickup</a>
+          <a class="btn s" href="#mt-svc" onclick="event.preventDefault();document.getElementById('mt-svc').scrollIntoView({behavior:'smooth'})">What we clean</a>
+        </div>
+      </div>
+      <img src="./images/tulips-wedding-gown.jpg" alt="A wedding gown in for cleaning at Miss Tulips">
+    </div>
+
+    <div class="eco">
+      <div class="in">
+        <div class="it"><div class="ic">🌿</div><h3>Genuinely green</h3><p>A real eco dry-cleaning process — not marketing. Clean, gentle products that are kinder to your clothes and the Okanagan.</p></div>
+        <div class="it"><div class="ic">👔</div><h3>Hand-pressed</h3><p>Every piece finished by hand by the Leong family. The kind of care a drop-box chain can't offer.</p></div>
+        <div class="it"><div class="ic">💚</div><h3>No enviro fee</h3><p>Premium, responsible cleaning at fair prices — with repeat-customer discounts, just like regulars love.</p></div>
+      </div>
+    </div>
+
+    <div class="sect" id="mt-svc">
+      <h2>What we clean</h2>
+      <p class="sub">From the everyday to the irreplaceable — handled with the same care.</p>
+      <div class="svc">
+        <div class="c star"><div class="tag">★ Signature</div><h3>Wedding-gown care</h3><p>Before &amp; after the big day — grass, mud and champagne gone, stitching gleaming white. Our most-loved service.</p></div>
+        <div class="c"><div class="tag">Everyday</div><h3>Suits &amp; shirts</h3><p>Crisp, hand-pressed, ready when promised. Weekly service for professionals.</p></div>
+        <div class="c"><div class="tag">Specialty</div><h3>Leather &amp; suede</h3><p>Cleaned and conditioned on site, daily — jackets, skirts and more.</p></div>
+        <div class="c"><div class="tag">Home</div><h3>Duvets &amp; linens</h3><p>Down duvets, comforters and household pieces refreshed and revived.</p></div>
+        <div class="c"><div class="tag">Business</div><h3>Commercial laundry</h3><p>Hotels, restaurants, clinics and clinics across the Okanagan — reliable, on schedule.</p></div>
+        <div class="c"><div class="tag">Rescue</div><h3>Tough stains</h3><p>Ink, blue-jean dye, old coffee — the stains other cleaners send away.</p></div>
+      </div>
+    </div>
+
+    <div class="sect" id="mt-book" style="padding-top:0">
+      <div class="book">
+        <div>
+          <h2>Schedule a pickup in 30 seconds</h2>
+          <p>The one thing the current site can't do. Book a free pickup and we'll collect, clean and return — no more racing to beat closing time down the alley.</p>
+          <ul class="steps">
+            <li><b>1</b> Tell us what needs cleaning</li>
+            <li><b>2</b> Pick a pickup window</li>
+            <li><b>3</b> We collect, clean &amp; return — pressed to perfection</li>
+          </ul>
+        </div>
+        <div>
+          <form class="bform" id="mt-form" onsubmit="return mtBook(event)">
+            <div class="f"><label>Name</label><input value="Jordan Lee" required></div>
+            <div class="f two">
+              <div><label>Phone</label><input value="(250) 555-0192"></div>
+              <div><label>Items</label><select><option>Suits &amp; shirts</option><option>Wedding gown</option><option>Duvet / bedding</option><option>Leather / suede</option><option>Mixed load</option></select></div>
+            </div>
+            <div class="f"><label>Pickup window</label><select><option>Tomorrow · 9–11 AM</option><option>Tomorrow · 1–3 PM</option><option>Thursday · 9–11 AM</option></select></div>
+            <button type="submit">Book my free pickup</button>
+          </form>
+          <div class="bok" id="mt-ok"><div class="ck">✓</div><h3>Pickup booked!</h3><p>We'll text a reminder and see you in your window. (Concept demo.)</p></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="rev">
+      <div class="sect" style="padding:0"><h2>Loved by Kelowna</h2></div>
+      <div class="rg">
+        <blockquote><div class="stars">★★★★★</div>"I used them for my wedding dress before and after the wedding and would recommend them without hesitation! James is wonderful and a pleasure to deal with."<cite>— Google review</cite></blockquote>
+        <blockquote><div class="stars">★★★★★</div>"They all came back beautifully white. I love how it's the only environmentally friendly dry cleaner in Kelowna... Thanks Leong family!"<cite>— Google review</cite></blockquote>
+        <blockquote><div class="stars">★★★★★</div>"Excellent service, removed a tough stain without damaging the blouse. Great prices."<cite>— Krissy E. · Google</cite></blockquote>
+      </div>
+    </div>
+
+    <div class="concept-foot">Independent redesign concept — not affiliated with or endorsed by Miss Tulips Green Dry Cleaner. The pickup scheduler is a demonstration only. Rating &amp; details reflect public Google data at time of research (July 2026).</div>
+  </section>
+<script>
+/* ---------- Miss Tulips booking demo ---------- */
+function mtBook(e){e.preventDefault();document.getElementById('mt-form').style.display='none';document.getElementById('mt-ok').classList.add('on');return false;}
+</script>
+</body>
+</html>
