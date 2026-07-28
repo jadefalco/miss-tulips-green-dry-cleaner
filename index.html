@@ -13,7 +13,7 @@ html{scroll-behavior:smooth}
 body{background:#0d0d0f;color:#e9e9ec;font-family:'Inter',system-ui,sans-serif;-webkit-font-smoothing:antialiased}
 body.viewing{overflow-x:hidden}
 a{color:inherit}
-img{display:block;max-width:100%}
+img{display:block;max-width:100%;height:auto}
 /* --- standalone overrides --- */
 body{overflow-x:hidden;background:#f6f8f3}
 .view{display:block;min-height:100vh}
@@ -40,6 +40,19 @@ body{overflow-x:hidden;background:#f6f8f3}
 #v-tulips .eco .it .ic{font-size:26px;margin-bottom:12px}
 #v-tulips .eco .it h3{font-family:'Fraunces';font-size:20px;font-weight:600;margin-bottom:8px;color:#fff}
 #v-tulips .eco .it p{font-size:14px;line-height:1.65;color:#c4d6bf}
+#v-tulips .proof{max-width:1120px;margin:0 auto;padding:56px 6vw 0}
+#v-tulips .proof .hd{text-align:center;margin-bottom:28px}
+#v-tulips .proof h2{font-family:'Fraunces';font-weight:600;font-size:clamp(24px,3.2vw,34px);color:#28382d}
+#v-tulips .proof .hd p{color:#6b7d70;margin:10px auto 0;max-width:54ch;line-height:1.6;font-size:15px}
+#v-tulips .proof .pg{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:18px}
+#v-tulips .proof figure{background:#fff;border:1px solid #e4ede0;border-radius:16px;overflow:hidden}
+#v-tulips .proof .pair{display:grid;grid-template-columns:1fr 1fr;gap:2px;background:#e4ede0}
+#v-tulips .proof .ph{position:relative;background:#fff}
+#v-tulips .proof img{width:100%;aspect-ratio:1/1;object-fit:cover}
+#v-tulips .proof .lb{position:absolute;left:8px;bottom:8px;background:rgba(20,32,24,.72);color:#fff;font-size:9.5px;font-weight:600;letter-spacing:.09em;text-transform:uppercase;padding:4px 9px;border-radius:11px}
+#v-tulips .proof .lb.on{background:#6b9a74}
+#v-tulips .proof figcaption{padding:16px 18px;font-size:13px;line-height:1.6;color:#5e7264}
+#v-tulips .proof figcaption b{display:block;font-family:'Fraunces';font-size:16px;font-weight:600;color:#2c3a30;margin-bottom:5px}
 #v-tulips .sect{max-width:1120px;margin:0 auto;padding:64px 6vw}
 #v-tulips .sect h2{font-family:'Fraunces';font-weight:600;font-size:clamp(28px,4vw,44px);color:#28382d;text-align:center}
 #v-tulips .sect .sub{text-align:center;color:#6b7d70;margin:10px auto 40px;max-width:52ch;line-height:1.6}
@@ -103,7 +116,7 @@ body{overflow-x:hidden;background:#f6f8f3}
           <a class="btn s" href="#mt-svc" onclick="event.preventDefault();document.getElementById('mt-svc').scrollIntoView({behavior:'smooth'})">What we clean</a>
         </div>
       </div>
-      <img src="./images/tulips-wedding-gown.jpg" alt="A wedding gown in for cleaning at Miss Tulips">
+      <img src="./images/tulips-wedding-gown.jpg" width="1115" height="1459" decoding="async" fetchpriority="high" alt="A wedding gown in for cleaning at Miss Tulips">
     </div>
 
     <div class="eco">
@@ -111,6 +124,36 @@ body{overflow-x:hidden;background:#f6f8f3}
         <div class="it"><div class="ic">🌿</div><h3>Genuinely green</h3><p>A real eco dry-cleaning process — not marketing. Clean, gentle products that are kinder to your clothes and the Okanagan.</p></div>
         <div class="it"><div class="ic">👔</div><h3>Hand-pressed</h3><p>Every piece finished by hand by the Leong family. The kind of care a drop-box chain can't offer.</p></div>
         <div class="it"><div class="ic">💚</div><h3>No enviro fee</h3><p>Premium, responsible cleaning at fair prices — with repeat-customer discounts, just like regulars love.</p></div>
+      </div>
+    </div>
+
+    <div class="proof">
+      <div class="hd">
+        <h2>Before, and after</h2>
+        <p>Not stock photography — real pieces that came across our counter, photographed on the shop floor either side of the clean.</p>
+      </div>
+      <div class="pg">
+        <figure>
+          <div class="pair">
+            <div class="ph"><img src="./images/ba/linen-before.jpg" width="400" height="400" loading="lazy" decoding="async" alt="Close-up of white damask linen with a spreading pink-red stain, the metal tip of a spotting gun applying solution at the left edge"><span class="lb">Before</span></div>
+            <div class="ph"><img src="./images/ba/linen-after.jpg" width="400" height="400" loading="lazy" decoding="async" alt="The same white damask linen after cleaning, the stain completely gone and the woven pattern clean and unmarked"><span class="lb on">After</span></div>
+          </div>
+          <figcaption><b>Red stain, white damask</b>A set-in red mark on damask linen, worked out by hand at the spotting board without dulling the weave.</figcaption>
+        </figure>
+        <figure>
+          <div class="pair">
+            <div class="ph"><img src="./images/ba/suede-before.jpg" width="400" height="400" loading="lazy" decoding="async" alt="The shoulder of a tan suede jacket laid on a stone counter, showing a dark irregular stain across the shoulder seam"><span class="lb">Before</span></div>
+            <div class="ph"><img src="./images/ba/suede-after.jpg" width="206" height="206" loading="lazy" decoding="async" alt="The same tan suede jacket hanging after cleaning, the back and shoulder an even tan with no visible staining"><span class="lb on">After</span></div>
+          </div>
+          <figcaption><b>Marked shoulder, tan suede</b>A dark stain across the shoulder of a suede jacket — cleaned and reconditioned on site, colour left even.</figcaption>
+        </figure>
+        <figure>
+          <div class="pair">
+            <div class="ph"><img src="./images/ba/dress-before.jpg" width="206" height="206" loading="lazy" decoding="async" alt="Close-up of finely pleated red dress fabric with a small dark spot near the seam"><span class="lb">Before</span></div>
+            <div class="ph"><img src="./images/ba/dress-after.jpg" width="206" height="206" loading="lazy" decoding="async" alt="The same pleated red fabric after cleaning, the spot gone and the pleats sharp and evenly coloured"><span class="lb on">After</span></div>
+          </div>
+          <figcaption><b>Dark spot, pleated red</b>A single dark spot on fine pleated fabric — lifted with the pleating and colour untouched.</figcaption>
+        </figure>
       </div>
     </div>
 
